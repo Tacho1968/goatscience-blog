@@ -1,6 +1,7 @@
 ---
 numero: 5
 fecha: 2026-11-30
+doi: "10.5281/zenodo.25064143"
 titulo: "Cryptosporidium and Giardia in dairy goat kids: how common are they, and are they a risk to people?"
 idea: "Across 61 Australian dairy goat herds, few young goats carried these parasites, but positives clustered in a handful of herds and mostly in the youngest kids. Nearly all were ruminant-adapted types; those with zoonotic potential were a minority."
 etiquetas: ["Cryptosporidium", "Giardia", "neonatal diarrhoea", "One Health"]

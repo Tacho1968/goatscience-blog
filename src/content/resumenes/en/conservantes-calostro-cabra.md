@@ -1,6 +1,7 @@
 ---
 numero: 1
 fecha: 2026-11-02
+doi: "10.5281/zenodo.25064019"
 titulo: "Can preservatives slow bacterial growth in stored goat colostrum?"
 idea: "Potassium sorbate and sodium benzoate held back bacterial growth in goat colostrum, both refrigerated and at room temperature. Sodium lactate barely helped. They are an extra safeguard, not a replacement for cooling and hygiene."
 etiquetas: ["colostrum", "preservation", "hygiene", "goat kids"]

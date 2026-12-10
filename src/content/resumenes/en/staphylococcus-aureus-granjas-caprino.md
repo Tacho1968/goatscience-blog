@@ -1,6 +1,7 @@
 ---
 numero: 3
 fecha: 2026-11-18
+doi: "10.5281/zenodo.25064079"
 titulo: "Where does Staphylococcus aureus hide on a dairy goat farm?"
 idea: "S. aureus was found on 27 of 29 Dutch dairy goat farms, in goats, on workers' hands and in the environment. Airborne dust was where it was detected most often, and strains circulated mainly within each farm."
 etiquetas: ["mastitis", "Staphylococcus aureus", "biosecurity", "One Health"]

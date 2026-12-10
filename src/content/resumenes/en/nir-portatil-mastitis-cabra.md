@@ -1,6 +1,7 @@
 ---
 numero: 6
 fecha: 2026-12-07
+doi: "10.5281/zenodo.25064155"
 titulo: "Can a pocket NIR scanner detect subclinical mastitis in goat milk?"
 idea: "A handheld NIR spectrometer, reading milk through the tube with no preparation, correctly classified 84% of samples when separating inflamed from healthy udder halves according to cathelicidin. Promising as a quick screening tool, but still exploratory."
 etiquetas: ["mastitis", "NIR", "milk quality", "rapid diagnostics"]

@@ -1,6 +1,7 @@
 ---
 numero: 4
 fecha: 2026-11-23
+doi: "10.5281/zenodo.25064108"
 titulo: "A 7,000-year-old goatskin: where did Iberia's first goats come from?"
 idea: "DNA from a tanned Neolithic hide found in a cave in Granada, Spain, shows it came from a domestic goat of European origin, most closely related to the Bermeya breed of northern Spain."
 etiquetas: ["ancient DNA", "domestication", "local breeds", "history"]

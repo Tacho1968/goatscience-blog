@@ -1,6 +1,7 @@
 ---
 numero: 2
 fecha: 2026-11-11
+doi: "10.5281/zenodo.25064054"
 titulo: "Paratuberculosis in goats: does the vaccination route matter for the gut's immune response?"
 idea: "Ten months after infection, the immune response in the goats' gut depended mainly on how severe the lesions were, not on whether the animals had been vaccinated orally, intradermally or subcutaneously."
 etiquetas: ["paratuberculosis", "vaccination", "mucosal immunity", "goat kids"]
