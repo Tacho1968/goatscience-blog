@@ -156,3 +156,20 @@ a:hover {
 :lang(zh) em {
   font-style: normal;
 }
+
+/* Impresión / PDF: solo el contenido del resumen. */
+@media print {
+  .site-head nav,
+  .sub,
+  .skip,
+  .tr,
+  .links {
+    display: none !important;
+  }
+  .card {
+    position: static !important;
+  }
+  body {
+    background: #fff;
+  }
+}
