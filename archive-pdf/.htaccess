@@ -1,0 +1,4 @@
+# Permite que Zenodo descargue estos PDF desde el navegador para archivarlos.
+<IfModule mod_headers.c>
+  Header set Access-Control-Allow-Origin "https://zenodo.org"
+</IfModule>
