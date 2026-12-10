@@ -1,5 +1,6 @@
 ---
 import TextPage from '../../components/TextPage.astro';
+import { AUTHORS } from '../../config';
 ---
 
 <TextPage lang="en" title="About" page="about">
@@ -18,9 +19,14 @@ import TextPage from '../../components/TextPage.astro';
   </ul>
   <h2>Who writes it</h2>
   <p>
-    Anastasio Argüello, Professor of Animal Production at the University of Las Palmas de Gran Canaria. His research
-    focuses on goat science: colostrum biology, passive immunity transfer, meat and milk quality, and neonatal ruminant
-    physiology.
+    Goat Science is written by researchers of the Animal Production and Biotechnology Group at the University Institute
+    of Animal Health and Food Safety (IUSA), University of Las Palmas de Gran Canaria:
   </p>
-  <p>ORCID: <a href="https://orcid.org/0000-0002-4426-0678">0000-0002-4426-0678</a></p>
+  <ul class="authors">
+    {AUTHORS.map((au) => (
+      <li>
+        {au.given} {au.family} · ORCID <a href={`https://orcid.org/${au.orcid}`}>{au.orcid}</a>
+      </li>
+    ))}
+  </ul>
 </TextPage>

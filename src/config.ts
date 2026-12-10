@@ -3,9 +3,19 @@
 export const LANGS = ['es', 'en', 'zh'] as const;
 export type Lang = (typeof LANGS)[number];
 
+// Autores del blog, en el orden de firma.
+export const AUTHORS = [
+  { given: 'Anastasio', family: 'Argüello', initials: 'A', orcid: '0000-0002-4426-0678' },
+  { given: 'Antonio', family: 'Morales-delaNuez', initials: 'A', orcid: '0000-0002-0184-2037' },
+  { given: 'Lorenzo E.', family: 'Hernández-Castellano', initials: 'LE', orcid: '0000-0003-2729-0434' },
+  { given: 'Noemí', family: 'Castro', initials: 'N', orcid: '0000-0002-3026-2031' },
+];
+
 export const SITE = {
   title: 'Goat Science',
-  author: 'Anastasio Argüello',
+  author: AUTHORS.map((a) => `${a.given} ${a.family}`).join(', '),
+  // Firma corta para citar: "Argüello A, Morales-delaNuez A, ..."
+  citeAuthors: AUTHORS.map((a) => `${a.family} ${a.initials}`).join(', '),
   orcid: 'https://orcid.org/0000-0002-4426-0678',
 };
 

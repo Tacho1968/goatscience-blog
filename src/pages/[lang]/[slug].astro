@@ -2,7 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Subscribe from '../../components/Subscribe.astro';
-import { LANGS, SITE, LICENSE, LANG_NAMES, type Lang } from '../../config';
+import { LANGS, SITE, AUTHORS, LICENSE, LANG_NAMES, type Lang } from '../../config';
 import { t, dateFmt, issueLabel } from '../../i18n';
 import { postsFor, slugOf, urlOf, translationsOf } from '../../lib/posts';
 
@@ -35,7 +35,7 @@ const citeTitle = /[.?!]$/.test(post.data.titulo) ? post.data.titulo : `${post.d
 <Base lang={lang} title={post.data.titulo} description={post.data.idea} alts={alts}>
   <Fragment slot="head">
     <meta name="citation_title" content={post.data.titulo} />
-    <meta name="citation_author" content="Argüello, Anastasio" />
+    {AUTHORS.map((au) => <meta name="citation_author" content={`${au.family}, ${au.given}`} />)}
     <meta name="citation_publication_date" content={isoDate.replaceAll('-', '/')} />
     <meta name="citation_journal_title" content={SITE.title} />
     <meta name="citation_language" content={lang} />
@@ -103,7 +103,7 @@ const citeTitle = /[.?!]$/.test(post.data.titulo) ? post.data.titulo : `${post.d
         <section class="cite" aria-labelledby="cite-h">
           <h2 id="cite-h">{s.citeAs}</h2>
           <p>
-            Argüello A ({year}). {citeTitle} <em>{SITE.title}</em>, {issueLabel(lang, post.data.numero)}.{' '}
+            {SITE.citeAuthors} ({year}). {citeTitle} <em>{SITE.title}</em>, {issueLabel(lang, post.data.numero)}.{' '}
             <a href={selfUrl}>{selfUrl}</a>
           </p>
           <p class="lic">

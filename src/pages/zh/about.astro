@@ -1,5 +1,6 @@
 ---
 import TextPage from '../../components/TextPage.astro';
+import { AUTHORS } from '../../config';
 ---
 
 <TextPage lang="zh" title="关于" page="about">
@@ -15,9 +16,13 @@ import TextPage from '../../components/TextPage.astro';
     <li>研究有哪些局限性？</li>
   </ul>
   <h2>作者</h2>
-  <p>
-    Anastasio Argüello，西班牙大加那利岛拉斯帕尔马斯大学动物生产学教授。研究方向为山羊科学：初乳生物学、被动免疫转移、肉与奶的品质，以及新生反刍动物生理学。
-  </p>
-  <p>ORCID：<a href="https://orcid.org/0000-0002-4426-0678">0000-0002-4426-0678</a></p>
+  <p>Goat Science 由西班牙大加那利岛拉斯帕尔马斯大学动物卫生与食品安全研究所（IUSA）动物生产与生物技术研究组的研究人员撰写：</p>
+  <ul class="authors">
+    {AUTHORS.map((au) => (
+      <li>
+        {au.given} {au.family} · ORCID <a href={`https://orcid.org/${au.orcid}`}>{au.orcid}</a>
+      </li>
+    ))}
+  </ul>
   <p>本站提供西班牙文、英文和中文三个版本。中文版由英文版翻译而来。</p>
 </TextPage>

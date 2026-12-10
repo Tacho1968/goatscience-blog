@@ -2,7 +2,7 @@ import rss from '@astrojs/rss';
 import type { APIContext } from 'astro';
 import MarkdownIt from 'markdown-it';
 import sanitizeHtml from 'sanitize-html';
-import { LANGS, SITE, LICENSE, type Lang } from '../../config';
+import { LANGS, SITE, AUTHORS, LICENSE, type Lang } from '../../config';
 import { t, issueLabel } from '../../i18n';
 import { postsFor, urlOf } from '../../lib/posts';
 
@@ -41,7 +41,7 @@ export async function GET(context: APIContext) {
         }),
         link: urlOf(p),
         categories: p.data.etiquetas,
-        customData: `<dc:creator>${esc(SITE.author)}</dc:creator>`,
+        customData: AUTHORS.map((au) => `<dc:creator>${esc(`${au.given} ${au.family}`)}</dc:creator>`).join(''),
       };
     }),
   });

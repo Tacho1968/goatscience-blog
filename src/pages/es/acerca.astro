@@ -1,5 +1,6 @@
 ---
 import TextPage from '../../components/TextPage.astro';
+import { AUTHORS } from '../../config';
 ---
 
 <TextPage lang="es" title="Acerca de" page="about">
@@ -18,9 +19,14 @@ import TextPage from '../../components/TextPage.astro';
   </ul>
   <h2>Quién escribe</h2>
   <p>
-    Anastasio Argüello, catedrático de Producción Animal en la Universidad de Las Palmas de Gran Canaria. Investiga en
-    ciencia caprina: biología del calostro, transferencia de inmunidad pasiva, calidad de carne y leche y fisiología del
-    rumiante neonato.
+    Goat Science lo escriben investigadores del Grupo de Producción Animal y Biotecnología del Instituto Universitario de
+    Sanidad Animal y Seguridad Alimentaria (IUSA) de la Universidad de Las Palmas de Gran Canaria:
   </p>
-  <p>ORCID: <a href="https://orcid.org/0000-0002-4426-0678">0000-0002-4426-0678</a></p>
+  <ul class="authors">
+    {AUTHORS.map((au) => (
+      <li>
+        {au.given} {au.family} · ORCID <a href={`https://orcid.org/${au.orcid}`}>{au.orcid}</a>
+      </li>
+    ))}
+  </ul>
 </TextPage>
