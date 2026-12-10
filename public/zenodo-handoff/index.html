@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><title>handoff</title>
+<p id="s">Esperando…</p>
+<script>
+(async () => {
+  const data = await (await fetch('records.json', {cache: 'no-store'})).json();
+  const s = document.getElementById('s');
+  let acked = false;
+  window.addEventListener('message', (e) => { if (e.origin === 'https://zenodo.org' && e.data === 'gs-ack') { acked = true; s.textContent = 'Datos entregados a Zenodo.'; } });
+  const send = () => { if (window.opener && !acked) { window.opener.postMessage({type: 'gs-records', data}, 'https://zenodo.org'); s.textContent = 'Enviando…'; } };
+  send(); const t = setInterval(() => { acked ? clearInterval(t) : send(); }, 1000);
+  if (!window.opener) s.textContent = 'Sin ventana de Zenodo.';
+})();
+</script>
