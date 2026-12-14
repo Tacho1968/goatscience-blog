@@ -1,6 +1,7 @@
 ---
 numero: 7
 fecha: 2026-12-14
+doi: "10.5281/zenodo.25187313"
 titulo: "Does having a person nearby calm an isolated goat?"
 idea: "Goats well used to people, isolated for five minutes, bleated and fretted less when a person, familiar or not, or another goat kept them company. But every goat went through the tests in the same order, so part of the effect may simply be that they got used to it."
 etiquetas: ["welfare", "behaviour", "human-animal relationship", "social isolation"]
