@@ -1,6 +1,7 @@
 ---
 numero: 8
 fecha: 2026-12-21
+doi: "10.5281/zenodo.25486543"
 titulo: "Q fever in goats: what happens in the two years after vaccinating the whole herd?"
 idea: "In two Murciano-Granadina herds hit by Q fever, vaccinating every goat and tightening biosecurity coincided with PCR-positive animals falling from 52% to 3% over two years, and with a clean farm environment by the end. But there was no unvaccinated herd for comparison, and only 29 animals were followed."
 etiquetas: ["Q fever", "Coxiella burnetii", "vaccination", "abortion", "biosecurity", "zoonosis"]
