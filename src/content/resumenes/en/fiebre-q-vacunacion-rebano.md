@@ -68,5 +68,4 @@ There are two other useful messages:
 - **Herd B moved to new premises** before the second kidding, which by itself may have reduced environmental contamination.
 - **There was one environmental sample per type and visit**, too few to claim the environment is clean.
 - **PCR detects DNA, not live bacteria.** A positive result does not prove that the animal is shedding infectious bacteria, and this applies especially to nasal swabs.
-- **Some inconsistencies in the text.** The abstract reports 10% positives at the second kidding, whereas the tables give 14% (3 of 21). The discussion states that the environment was negative after two years, but the table shows positive troughs and air at that point: the environment was only negative at the final visit.
 - **The microbiota part is exploratory**: it involves many comparisons with few samples per group and is best read as hypothesis-generating.

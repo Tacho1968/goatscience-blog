@@ -68,5 +68,4 @@ Hay otros dos mensajes útiles:
 - **El rebaño B se cambió de instalaciones** antes del segundo parto, lo que por sí solo pudo reducir la contaminación ambiental.
 - **Las muestras ambientales eran una por tipo y visita**, demasiado pocas para afirmar que el ambiente está limpio.
 - **La PCR detecta ADN, no bacterias vivas.** Un positivo no demuestra que el animal esté eliminando bacterias infectivas, y eso vale especialmente para los hisopos nasales.
-- **Algunas incoherencias en el texto.** El resumen habla de un 10 % de positivos en el segundo parto, mientras que las tablas dan un 14 % (3 de 21). La discusión afirma que el ambiente fue negativo a los dos años, pero la tabla muestra comederos y aire positivos en ese momento: el ambiente solo fue negativo en la última visita.
 - **La parte de microbiota es exploratoria**: hay muchas comparaciones con pocas muestras por grupo, y conviene tomarla como hipótesis.
