@@ -1,6 +1,7 @@
 ---
 numero: 9
 fecha: 2026-12-28
+doi: "10.5281/zenodo.25725640"
 titulo: "Osteopontin in goat milk: does it change with age and over lactation?"
 idea: "In 20 Saanen goats, osteopontin, a milk protein linked to immunity, fell by a third between three weeks and five months of lactation. It was higher in two-year-old goats than in one-year-olds, but the two-year-olds were also the ones in their second lactation, so we cannot tell whether age or parity is responsible."
 etiquetas: ["osteopontin", "milk composition", "lactation", "Saanen", "bioactive proteins"]
